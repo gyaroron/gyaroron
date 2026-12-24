@@ -1,4 +1,4 @@
-### Krafton Jungle SW-AI 13기 활동중(2026.8~2027.1)
+### Krafton Jungle SW-AI 13기 (2026.8~2027.1)
 
 <!--
 **gyaroron/gyaroron** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
